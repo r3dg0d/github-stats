@@ -1,0 +1,40 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["stats.py", ".github/workflows/update.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests
+        run: python3 tests/test_stats.py
+      - name: Render cards
+        env:
+          # The workflow's own token: it can read public data only, so private
+          # repositories and private contributions never reach the cards.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 stats.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- generated/ && [ -z "$(git status --porcelain generated/)" ]; then
+            echo "No changes."; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add generated/
+          git commit -m "stats: update cards"
+          git push
