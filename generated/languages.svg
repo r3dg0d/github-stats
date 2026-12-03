@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210" role="img" aria-labelledby="t d">
+<title id="t">Languages · public repos</title><desc id="d">Languages by code size across public repositories: TypeScript 39.9%, Python 22.1%, Java 19.6%, Rust 7.6%, GLSL 4.5%, HTML 1.8%, Other 4.5%.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141414"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+  <radialGradient id="glow" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#3174c2" stop-opacity=".22"/><stop offset="1" stop-color="#3174c2" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .t{font:500 11px 'JetBrains Mono',ui-monospace,'SFMono-Regular',Consolas,monospace;letter-spacing:.08em;fill:#a1a1a1}
+  .v{font:600 26px 'Space Grotesk','Google Sans Flex','Inter',system-ui,sans-serif;fill:#ededed;letter-spacing:-.02em}
+  .va{font:600 26px 'Space Grotesk','Google Sans Flex','Inter',system-ui,sans-serif;fill:#75a8dc;letter-spacing:-.02em}
+  .k{font:400 12.5px 'Google Sans Flex','Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#a1a1a1}
+  .s{font:400 11px 'JetBrains Mono',ui-monospace,'SFMono-Regular',Consolas,monospace;fill:#8c8c8c}
+  .l{font:500 12.5px 'Google Sans Flex','Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;fill:#ededed}
+  .n{font:400 11px 'JetBrains Mono',ui-monospace,'SFMono-Regular',Consolas,monospace;fill:#8c8c8c}
+</style>
+<rect x=".5" y=".5" width="479" height="209" rx="22" fill="url(#bg)" stroke="#262626"/>
+<rect x=".5" y=".5" width="479" height="209" rx="22" fill="url(#glow)"/>
+<g transform="translate(24 30)">
+  <rect width="22" height="22" rx="6" y="-15" fill="#122c4a"/>
+  <rect x="4" y="-9" width="3.4" height="10" rx="1.4" fill="#75a8dc" fill-opacity=".38"/>
+  <rect x="9.3" y="-11" width="3.4" height="14" rx="1.4" fill="#75a8dc"/>
+  <rect x="14.6" y="-9" width="3.4" height="10" rx="1.4" fill="#75a8dc" fill-opacity=".38"/>
+  <text x="32" class="t">LANGUAGES · PUBLIC REPOS</text>
+</g>
+<rect x="24.0" y="62" width="169.2" height="8" rx="2" fill="#75a8dc"/>
+<rect x="196.2" y="62" width="92.4" height="8" rx="2" fill="#3174c2"/>
+<rect x="291.6" y="62" width="81.8" height="8" rx="2" fill="#bb92d8"/>
+<rect x="376.4" y="62" width="30.0" height="8" rx="2" fill="#76b17c"/>
+<rect x="409.4" y="62" width="16.5" height="8" rx="2" fill="#d9c27a"/>
+<rect x="428.9" y="62" width="4.7" height="8" rx="2" fill="#df8184"/>
+<rect x="436.6" y="62" width="16.4" height="8" rx="2" fill="#3a3a3a"/>
+<circle cx="28" cy="98" r="4" fill="#75a8dc"/><text x="40" y="102" class="l">TypeScript</text><text x="224" y="102" class="n" text-anchor="end">39.9%</text>
+<circle cx="248" cy="98" r="4" fill="#3174c2"/><text x="260" y="102" class="l">Python</text><text x="444" y="102" class="n" text-anchor="end">22.1%</text>
+<circle cx="28" cy="124" r="4" fill="#bb92d8"/><text x="40" y="128" class="l">Java</text><text x="224" y="128" class="n" text-anchor="end">19.6%</text>
+<circle cx="248" cy="124" r="4" fill="#76b17c"/><text x="260" y="128" class="l">Rust</text><text x="444" y="128" class="n" text-anchor="end">7.6%</text>
+<circle cx="28" cy="150" r="4" fill="#d9c27a"/><text x="40" y="154" class="l">GLSL</text><text x="224" y="154" class="n" text-anchor="end">4.5%</text>
+<circle cx="248" cy="150" r="4" fill="#df8184"/><text x="260" y="154" class="l">HTML</text><text x="444" y="154" class="n" text-anchor="end">1.8%</text>
+<circle cx="28" cy="176" r="4" fill="#3a3a3a"/><text x="40" y="180" class="l">Other</text><text x="224" y="180" class="n" text-anchor="end">4.5%</text>
+</svg>
