@@ -1,12 +1,12 @@
 {
   "login": "r3dg0d",
-  "repos": 30,
+  "repos": 32,
   "stars": 4,
   "forks": 0,
   "followers": 15,
-  "contributions": 354,
-  "commits": 298,
-  "prs": 13,
+  "contributions": 429,
+  "commits": 355,
+  "prs": 29,
   "issues": 11,
   "reviews": 0,
   "streak": 2,
@@ -14,11 +14,11 @@
   "langs": [
     [
       "TypeScript",
-      3895244
+      3943035
     ],
     [
       "Python",
-      2158878
+      2199617
     ],
     [
       "Java",
@@ -26,7 +26,7 @@
     ],
     [
       "Rust",
-      746123
+      950941
     ],
     [
       "GLSL",
@@ -34,31 +34,31 @@
     ],
     [
       "HTML",
-      175212
+      200318
     ],
     [
       "Nix",
-      106004
+      109461
+    ],
+    [
+      "Shell",
+      100226
     ],
     [
       "C++",
       99468
     ],
     [
-      "Shell",
-      99102
+      "QML",
+      94073
     ],
     [
       "CSS",
-      48673
+      87971
     ],
     [
       "JavaScript",
-      45630
-    ],
-    [
-      "QML",
-      34762
+      57498
     ],
     [
       "CMake",
@@ -74,5 +74,5 @@
     ]
   ],
   "first_day": "2025-11-30",
-  "last_day": "2026-12-03"
+  "last_day": "2026-12-04"
 }
