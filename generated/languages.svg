@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210" role="img" aria-labelledby="t d">
-<title id="t">Languages · public repos</title><desc id="d">Languages by code size across public repositories: TypeScript 38.6%, Python 21.5%, Java 18.8%, Rust 9.3%, GLSL 4.3%, HTML 2.0%, Other 5.4%.</desc>
+<title id="t">Languages · public repos</title><desc id="d">Languages by code size across public repositories: TypeScript 38.2%, Python 21.3%, Java 18.6%, Rust 9.9%, GLSL 4.3%, HTML 1.9%, Other 5.7%.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141414"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
   <radialGradient id="glow" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#3174c2" stop-opacity=".22"/><stop offset="1" stop-color="#3174c2" stop-opacity="0"/></radialGradient>
@@ -22,18 +22,18 @@
   <rect x="14.6" y="-9" width="3.4" height="10" rx="1.4" fill="#75a8dc" fill-opacity=".38"/>
   <text x="32" class="t">LANGUAGES · PUBLIC REPOS</text>
 </g>
-<rect x="24.0" y="62" width="163.9" height="8" rx="2" fill="#75a8dc"/>
-<rect x="190.9" y="62" width="90.1" height="8" rx="2" fill="#3174c2"/>
-<rect x="284.0" y="62" width="78.2" height="8" rx="2" fill="#bb92d8"/>
-<rect x="365.2" y="62" width="37.2" height="8" rx="2" fill="#76b17c"/>
-<rect x="405.4" y="62" width="15.7" height="8" rx="2" fill="#d9c27a"/>
-<rect x="424.1" y="62" width="5.5" height="8" rx="2" fill="#df8184"/>
-<rect x="432.6" y="62" width="20.4" height="8" rx="2" fill="#3a3a3a"/>
-<circle cx="28" cy="98" r="4" fill="#75a8dc"/><text x="40" y="102" class="l">TypeScript</text><text x="224" y="102" class="n" text-anchor="end">38.6%</text>
-<circle cx="248" cy="98" r="4" fill="#3174c2"/><text x="260" y="102" class="l">Python</text><text x="444" y="102" class="n" text-anchor="end">21.5%</text>
-<circle cx="28" cy="124" r="4" fill="#bb92d8"/><text x="40" y="128" class="l">Java</text><text x="224" y="128" class="n" text-anchor="end">18.8%</text>
-<circle cx="248" cy="124" r="4" fill="#76b17c"/><text x="260" y="128" class="l">Rust</text><text x="444" y="128" class="n" text-anchor="end">9.3%</text>
+<rect x="24.0" y="62" width="162.2" height="8" rx="2" fill="#75a8dc"/>
+<rect x="189.2" y="62" width="89.1" height="8" rx="2" fill="#3174c2"/>
+<rect x="281.3" y="62" width="77.4" height="8" rx="2" fill="#bb92d8"/>
+<rect x="361.7" y="62" width="39.8" height="8" rx="2" fill="#76b17c"/>
+<rect x="404.4" y="62" width="15.5" height="8" rx="2" fill="#d9c27a"/>
+<rect x="422.9" y="62" width="5.4" height="8" rx="2" fill="#df8184"/>
+<rect x="431.3" y="62" width="21.7" height="8" rx="2" fill="#3a3a3a"/>
+<circle cx="28" cy="98" r="4" fill="#75a8dc"/><text x="40" y="102" class="l">TypeScript</text><text x="224" y="102" class="n" text-anchor="end">38.2%</text>
+<circle cx="248" cy="98" r="4" fill="#3174c2"/><text x="260" y="102" class="l">Python</text><text x="444" y="102" class="n" text-anchor="end">21.3%</text>
+<circle cx="28" cy="124" r="4" fill="#bb92d8"/><text x="40" y="128" class="l">Java</text><text x="224" y="128" class="n" text-anchor="end">18.6%</text>
+<circle cx="248" cy="124" r="4" fill="#76b17c"/><text x="260" y="128" class="l">Rust</text><text x="444" y="128" class="n" text-anchor="end">9.9%</text>
 <circle cx="28" cy="150" r="4" fill="#d9c27a"/><text x="40" y="154" class="l">GLSL</text><text x="224" y="154" class="n" text-anchor="end">4.3%</text>
-<circle cx="248" cy="150" r="4" fill="#df8184"/><text x="260" y="154" class="l">HTML</text><text x="444" y="154" class="n" text-anchor="end">2.0%</text>
-<circle cx="28" cy="176" r="4" fill="#3a3a3a"/><text x="40" y="180" class="l">Other</text><text x="224" y="180" class="n" text-anchor="end">5.4%</text>
+<circle cx="248" cy="150" r="4" fill="#df8184"/><text x="260" y="154" class="l">HTML</text><text x="444" y="154" class="n" text-anchor="end">1.9%</text>
+<circle cx="28" cy="176" r="4" fill="#3a3a3a"/><text x="40" y="180" class="l">Other</text><text x="224" y="180" class="n" text-anchor="end">5.7%</text>
 </svg>
