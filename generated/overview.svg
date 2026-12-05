@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210" role="img" aria-labelledby="t d">
-<title id="t">r3dg0d · GitHub</title><desc id="d">436 contributions and 360 commits in the last year, 3-day current streak (longest 5), 32 public repositories, 4 stars, 31 pull requests, 11 issues.</desc>
+<title id="t">r3dg0d · GitHub</title><desc id="d">494 contributions and 409 commits in the last year, 3-day current streak (longest 5), 32 public repositories, 4 stars, 40 pull requests, 11 issues.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141414"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
   <radialGradient id="glow" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#3174c2" stop-opacity=".22"/><stop offset="1" stop-color="#3174c2" stop-opacity="0"/></radialGradient>
@@ -22,10 +22,10 @@
   <rect x="14.6" y="-9" width="3.4" height="10" rx="1.4" fill="#75a8dc" fill-opacity=".38"/>
   <text x="32" class="t">R3DG0D · GITHUB</text>
 </g>
-<text x="24" y="80" class="va">436</text><text x="24" y="99" class="k">contributions</text><text x="24" y="115" class="s">last 12 months</text>
-<text x="172" y="80" class="v">360</text><text x="172" y="99" class="k">commits</text><text x="172" y="115" class="s">last 12 months</text>
+<text x="24" y="80" class="va">494</text><text x="24" y="99" class="k">contributions</text><text x="24" y="115" class="s">last 12 months</text>
+<text x="172" y="80" class="v">409</text><text x="172" y="99" class="k">commits</text><text x="172" y="115" class="s">last 12 months</text>
 <text x="320" y="80" class="v">3 d</text><text x="320" y="99" class="k">current streak</text><text x="320" y="115" class="s">longest 5 days</text>
 <text x="24" y="148" class="v">32</text><text x="24" y="167" class="k">public repos</text><text x="24" y="183" class="s">4 stars · 0 forks</text>
-<text x="172" y="148" class="v">31</text><text x="172" y="167" class="k">pull requests</text><text x="172" y="183" class="s">0 reviews</text>
+<text x="172" y="148" class="v">40</text><text x="172" y="167" class="k">pull requests</text><text x="172" y="183" class="s">0 reviews</text>
 <text x="320" y="148" class="v">11</text><text x="320" y="167" class="k">issues</text><text x="320" y="183" class="s">last 12 months</text>
 </svg>

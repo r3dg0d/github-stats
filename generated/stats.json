@@ -4,9 +4,9 @@
   "stars": 4,
   "forks": 0,
   "followers": 14,
-  "contributions": 436,
-  "commits": 360,
-  "prs": 31,
+  "contributions": 494,
+  "commits": 409,
+  "prs": 40,
   "issues": 11,
   "reviews": 0,
   "streak": 3,
@@ -21,12 +21,12 @@
       2199617
     ],
     [
-      "Java",
-      1918311
+      "Rust",
+      2128705
     ],
     [
-      "Rust",
-      1020739
+      "Java",
+      1918311
     ],
     [
       "GLSL",
@@ -41,12 +41,12 @@
       123787
     ],
     [
-      "Nix",
-      109964
+      "Shell",
+      113003
     ],
     [
-      "Shell",
-      105169
+      "Nix",
+      109964
     ],
     [
       "C++",
@@ -74,5 +74,5 @@
     ]
   ],
   "first_day": "2025-11-30",
-  "last_day": "2026-12-04"
+  "last_day": "2026-12-05"
 }
