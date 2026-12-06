@@ -22,12 +22,12 @@
   <rect x="14.6" y="-9" width="3.4" height="10" rx="1.4" fill="#75a8dc" fill-opacity=".38"/>
   <text x="32" class="t">LANGUAGES · PUBLIC REPOS</text>
 </g>
-<rect x="24.0" y="62" width="146.1" height="8" rx="2" fill="#75a8dc"/>
-<rect x="173.1" y="62" width="80.1" height="8" rx="2" fill="#3174c2"/>
-<rect x="256.2" y="62" width="77.5" height="8" rx="2" fill="#bb92d8"/>
-<rect x="336.7" y="62" width="69.5" height="8" rx="2" fill="#76b17c"/>
-<rect x="409.2" y="62" width="13.7" height="8" rx="2" fill="#d9c27a"/>
-<rect x="425.9" y="62" width="4.6" height="8" rx="2" fill="#df8184"/>
+<rect x="24.0" y="62" width="146.0" height="8" rx="2" fill="#75a8dc"/>
+<rect x="173.0" y="62" width="80.1" height="8" rx="2" fill="#3174c2"/>
+<rect x="256.1" y="62" width="77.4" height="8" rx="2" fill="#bb92d8"/>
+<rect x="336.6" y="62" width="69.5" height="8" rx="2" fill="#76b17c"/>
+<rect x="409.1" y="62" width="13.7" height="8" rx="2" fill="#d9c27a"/>
+<rect x="425.7" y="62" width="4.7" height="8" rx="2" fill="#df8184"/>
 <rect x="433.4" y="62" width="19.6" height="8" rx="2" fill="#3a3a3a"/>
 <circle cx="28" cy="98" r="4" fill="#75a8dc"/><text x="40" y="102" class="l">TypeScript</text><text x="224" y="102" class="n" text-anchor="end">34.5%</text>
 <circle cx="248" cy="98" r="4" fill="#3174c2"/><text x="260" y="102" class="l">Python</text><text x="444" y="102" class="n" text-anchor="end">19.2%</text>
