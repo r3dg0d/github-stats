@@ -4,17 +4,17 @@
   "stars": 4,
   "forks": 0,
   "followers": 14,
-  "contributions": 501,
-  "commits": 414,
-  "prs": 40,
-  "issues": 11,
+  "contributions": 530,
+  "commits": 439,
+  "prs": 43,
+  "issues": 12,
   "reviews": 0,
   "streak": 5,
   "longest": 5,
   "langs": [
     [
       "TypeScript",
-      3943035
+      4179879
     ],
     [
       "Python",
@@ -46,7 +46,7 @@
     ],
     [
       "Nix",
-      109964
+      110283
     ],
     [
       "C++",
