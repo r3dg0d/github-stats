@@ -1,56 +1,56 @@
 {
   "login": "r3dg0d",
-  "repos": 34,
+  "repos": 32,
   "stars": 4,
   "forks": 0,
   "followers": 14,
-  "contributions": 540,
-  "commits": 445,
-  "prs": 45,
-  "issues": 14,
+  "contributions": 552,
+  "commits": 450,
+  "prs": 55,
+  "issues": 13,
   "reviews": 0,
-  "streak": 5,
+  "streak": 2,
   "longest": 5,
   "langs": [
     [
       "TypeScript",
-      4217828
+      4480485
     ],
     [
       "Python",
-      2199617
+      2718752
     ],
     [
       "Rust",
-      2128705
+      2271443
     ],
     [
       "Java",
-      1918311
+      1988547
     ],
     [
       "GLSL",
       441259
     ],
     [
-      "HTML",
-      204260
+      "QML",
+      207568
     ],
     [
-      "QML",
-      123787
+      "HTML",
+      200311
     ],
     [
       "Shell",
-      113003
-    ],
-    [
-      "Nix",
-      110283
+      173102
     ],
     [
       "C++",
-      99468
+      121039
+    ],
+    [
+      "Nix",
+      112255
     ],
     [
       "CSS",
@@ -58,11 +58,11 @@
     ],
     [
       "JavaScript",
-      57498
+      69152
     ],
     [
       "CMake",
-      2612
+      5223
     ],
     [
       "Makefile",
@@ -74,5 +74,5 @@
     ]
   ],
   "first_day": "2025-12-07",
-  "last_day": "2026-12-07"
+  "last_day": "2026-12-08"
 }
