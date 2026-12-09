@@ -4,12 +4,12 @@
   "stars": 4,
   "forks": 0,
   "followers": 14,
-  "contributions": 552,
-  "commits": 450,
-  "prs": 55,
+  "contributions": 650,
+  "commits": 522,
+  "prs": 81,
   "issues": 13,
   "reviews": 0,
-  "streak": 2,
+  "streak": 4,
   "longest": 5,
   "langs": [
     [
@@ -18,39 +18,39 @@
     ],
     [
       "Python",
-      2718752
+      2963297
     ],
     [
       "Rust",
-      2271443
+      2317595
     ],
     [
       "Java",
       1988547
     ],
     [
+      "QML",
+      461740
+    ],
+    [
       "GLSL",
       441259
     ],
     [
-      "QML",
-      207568
+      "Shell",
+      218446
     ],
     [
       "HTML",
       200311
     ],
     [
-      "Shell",
-      173102
+      "Nix",
+      121095
     ],
     [
       "C++",
       121039
-    ],
-    [
-      "Nix",
-      112255
     ],
     [
       "CSS",
@@ -74,5 +74,5 @@
     ]
   ],
   "first_day": "2025-12-07",
-  "last_day": "2026-12-08"
+  "last_day": "2026-12-09"
 }
