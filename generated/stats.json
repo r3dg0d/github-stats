@@ -4,21 +4,21 @@
   "stars": 4,
   "forks": 0,
   "followers": 14,
-  "contributions": 656,
-  "commits": 522,
-  "prs": 87,
+  "contributions": 693,
+  "commits": 551,
+  "prs": 95,
   "issues": 13,
   "reviews": 0,
-  "streak": 4,
+  "streak": 5,
   "longest": 5,
   "langs": [
     [
       "TypeScript",
-      4480485
+      4985290
     ],
     [
       "Python",
-      2963297
+      2966547
     ],
     [
       "Rust",
@@ -46,7 +46,7 @@
     ],
     [
       "Nix",
-      121095
+      121373
     ],
     [
       "C++",
@@ -65,12 +65,12 @@
       5223
     ],
     [
-      "Makefile",
-      1302
+      "Dockerfile",
+      1359
     ],
     [
-      "Dockerfile",
-      1274
+      "Makefile",
+      1302
     ]
   ],
   "first_day": "2025-12-07",
