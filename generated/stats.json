@@ -4,21 +4,21 @@
   "stars": 4,
   "forks": 0,
   "followers": 14,
-  "contributions": 749,
-  "commits": 598,
-  "prs": 103,
+  "contributions": 779,
+  "commits": 625,
+  "prs": 106,
   "issues": 13,
   "reviews": 0,
-  "streak": 0,
+  "streak": 1,
   "longest": 5,
   "langs": [
     [
       "TypeScript",
-      4985290
+      5246087
     ],
     [
       "Python",
-      3413321
+      3434224
     ],
     [
       "Rust",
@@ -38,7 +38,7 @@
     ],
     [
       "Shell",
-      272751
+      339429
     ],
     [
       "HTML",
@@ -46,7 +46,7 @@
     ],
     [
       "Nix",
-      125708
+      160062
     ],
     [
       "C++",
