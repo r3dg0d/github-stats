@@ -4,17 +4,17 @@
   "stars": 5,
   "forks": 0,
   "followers": 14,
-  "contributions": 791,
-  "commits": 633,
-  "prs": 110,
+  "contributions": 795,
+  "commits": 636,
+  "prs": 111,
   "issues": 13,
   "reviews": 0,
-  "streak": 0,
+  "streak": 1,
   "longest": 5,
   "langs": [
     [
       "TypeScript",
-      5197060
+      5313563
     ],
     [
       "Python",
@@ -42,11 +42,11 @@
     ],
     [
       "HTML",
-      211769
+      220956
     ],
     [
       "Nix",
-      160062
+      160081
     ],
     [
       "C++",
@@ -54,11 +54,11 @@
     ],
     [
       "CSS",
-      87971
+      102010
     ],
     [
       "JavaScript",
-      69152
+      97162
     ],
     [
       "C",
@@ -78,5 +78,5 @@
     ]
   ],
   "first_day": "2025-12-28",
-  "last_day": "2026-12-30"
+  "last_day": "2026-12-31"
 }
