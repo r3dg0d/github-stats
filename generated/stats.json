@@ -1,15 +1,15 @@
 {
   "login": "r3dg0d",
-  "repos": 33,
+  "repos": 35,
   "stars": 5,
   "forks": 0,
   "followers": 14,
-  "contributions": 795,
-  "commits": 636,
+  "contributions": 820,
+  "commits": 642,
   "prs": 111,
-  "issues": 13,
+  "issues": 30,
   "reviews": 0,
-  "streak": 1,
+  "streak": 3,
   "longest": 5,
   "langs": [
     [
@@ -18,27 +18,27 @@
     ],
     [
       "Python",
-      3434224
-    ],
-    [
-      "Rust",
-      2321227
+      3581709
     ],
     [
       "Java",
-      1988547
+      2591094
+    ],
+    [
+      "Rust",
+      2584367
     ],
     [
       "QML",
-      538645
+      743211
     ],
     [
       "GLSL",
-      441259
+      619268
     ],
     [
       "Shell",
-      339429
+      353236
     ],
     [
       "HTML",
@@ -46,7 +46,7 @@
     ],
     [
       "Nix",
-      160081
+      169001
     ],
     [
       "C++",
@@ -58,7 +58,7 @@
     ],
     [
       "JavaScript",
-      97162
+      101395
     ],
     [
       "C",
@@ -69,14 +69,14 @@
       5223
     ],
     [
-      "Dockerfile",
-      1359
+      "Makefile",
+      3184
     ],
     [
-      "Makefile",
-      1302
+      "Dockerfile",
+      1359
     ]
   ],
   "first_day": "2025-12-28",
-  "last_day": "2026-12-31"
+  "last_day": "2027-01-01"
 }
